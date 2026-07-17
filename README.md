@@ -46,7 +46,7 @@ world-happiness-data-analysis/
 ## ▶️ Installation
 
 1. Clone the repository:
-   git clone https://github.com/yourusername/world-happiness-data-analysis.git
+   git clone https://github.com/minakshi-kri-vishwas/world-happiness-data-analysis.git
 
 2. Move to the project directory:
    cd world-happiness-data-analysis
