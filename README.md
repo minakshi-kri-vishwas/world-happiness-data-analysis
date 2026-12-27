@@ -5,10 +5,12 @@
 
 This project performs Exploratory Data Analysis (EDA) on the World Happiness Dataset using Python. It analyzes various factors affecting happiness scores across different countries and regions and presents insights through statistical analysis and visualizations.
 
+> **Note:** Data source unverified (obtained from an EDA site). Results should not be treated as real rankings.
+
 ## 🚀 Features
 
 * Data Cleaning and Preprocessing
-* Handling Missing Values
+* Checks for Missing Values
 * Country-wise and Region-wise Analysis
 * Happiness Level Classification
 * Correlation Analysis
@@ -34,14 +36,15 @@ This project performs Exploratory Data Analysis (EDA) on the World Happiness Dat
 
 ## 📂 Project Structure
 
+```text
 world-happiness-data-analysis/
-├── data/
-│   └── world_happiness.csv
-├── notebooks/
-│   └── World_Happiness_Analysis.ipynb
-├── README.md
+├── World_Happiness_Analysis.ipynb
+├── world_happiness_2026.csv
 ├── requirements.txt
-└── LICENSE
+├── README.md
+├── LICENSE
+└── .gitignore
+```
 
 ## ▶️ Installation
 
