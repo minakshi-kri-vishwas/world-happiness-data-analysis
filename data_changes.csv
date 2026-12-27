@@ -1,0 +1,157 @@
+country,change,old_values,new_rank,new_score
+Finland,rank and score unchanged,rank 1 score 7.764,1,7.764
+Iceland,rank or score updated,rank 2 score 7.701,2,7.54
+Denmark,rank or score updated,rank 3 score 7.688,3,7.539
+Costa Rica,rank and score unchanged,rank 4 score 7.439,4,7.439
+Sweden,rank or score updated,rank 5 score 7.401,5,7.255
+Norway,rank or score updated,rank 6 score 7.392,6,7.242
+Netherlands,rank or score updated,rank 7 score 7.319,7,7.223
+Israel,rank or score updated,rank 8 score 7.234,8,7.187
+Luxembourg,rank or score updated,rank 9 score 7.228,9,7.063
+Switzerland,rank or score updated,rank 10 score 7.201,10,7.018
+New Zealand,rank or score updated,rank 13 score 6.948,11,6.995
+Mexico,rank and score unchanged,rank 12 score 6.972,12,6.972
+Ireland,rank or score updated,rank 24 score 6.811,13,6.928
+Belgium,rank or score updated,rank 18 score 6.894,14,6.926
+Australia,rank or score updated,rank 11 score 7.181,15,6.916
+Kosovo,repeated rows replaced,rank 16 score 6.91; rank 36 score 6.321,16,6.91
+Germany,rank or score updated,rank 14 score 6.941,17,6.882
+Slovenia,rank or score updated,rank 20 score 6.871,18,6.868
+Austria,rank or score updated,rank 17 score 6.905,19,6.845
+Czechia,rank or score updated,rank 19 score 6.888,20,6.821
+United Arab Emirates,rank or score updated,rank 21 score 6.851,21,6.821
+Saudi Arabia,rank or score updated,rank 22 score 6.831,22,6.817
+United States,rank and score unchanged,rank 23 score 6.816,23,6.816
+Poland,rank or score updated,rank 28 score 6.541,24,6.768
+Canada,rank or score updated,rank 15 score 6.931,25,6.741
+Taiwan Province of China,rank or score updated,rank 26 score 6.681,26,6.714
+Belize,added,,27,6.711
+Lithuania,rank or score updated,rank 30 score 6.498,28,6.704
+United Kingdom,rank or score updated,rank 25 score 6.694,29,6.694
+Serbia,rank or score updated,rank 37 score 6.301,30,6.691
+Uruguay,rank or score updated,rank 47 score 6.001,31,6.635
+Brazil,rank or score updated,rank 44 score 6.081,32,6.634
+Kazakhstan,rank or score updated,rank 54 score 5.831,33,6.633
+Romania,rank or score updated,rank 35 score 6.351,34,6.629
+France,rank or score updated,rank 27 score 6.586,35,6.586
+Singapore,rank or score updated,rank 41 score 6.201,36,6.585
+El Salvador,added,,37,6.578
+Italy,rank or score updated,rank 34 score 6.381,38,6.574
+Panama,rank or score updated,rank 56 score 5.791,39,6.547
+Kuwait,added,,40,6.543
+Spain,rank or score updated,rank 33 score 6.401,41,6.54
+Guatemala,added,,42,6.533
+Malta,added,,43,6.436
+Argentina,rank or score updated,rank 45 score 6.041,44,6.43
+Viet Nam,rank or score updated,rank 61 score 5.691,45,6.428
+Estonia,rank or score updated,rank 29 score 6.521,46,6.41
+Bosnia and Herzegovina,added,,47,6.381
+Latvia,rank or score updated,rank 32 score 6.421,48,6.365
+Jamaica,added,,49,6.305
+Chile,rank or score updated,rank 46 score 6.021,50,6.302
+Nicaragua,rank or score updated,rank 60 score 5.711,51,6.301
+Thailand,rank or score updated,rank 51 score 5.891,52,6.296
+Uzbekistan,added,,53,6.283
+Slovakia,rank or score updated,rank 31 score 6.481,54,6.255
+Bahrain,added,,55,6.254
+Philippines,rank or score updated,rank 62 score 5.671,56,6.206
+Paraguay,rank or score updated,rank 57 score 5.771,57,6.198
+Oman,added,,58,6.197
+Ecuador,rank or score updated,rank 55 score 5.811,59,6.144
+Montenegro,added,,60,6.139
+Japan,rank or score updated,rank 42 score 6.13,61,6.13
+Cyprus,added,,62,6.126
+Honduras,rank or score updated,rank 64 score 5.631,63,6.096
+Dominican Republic,added,,64,6.093
+China,rank or score updated,rank 48 score 5.973,65,6.074
+Kyrgyzstan,rank or score updated,rank 66 score 5.591,66,6.049
+Republic of Korea,rank or score updated,rank 43 score 6.101,67,6.04
+Colombia,rank or score updated,rank 53 score 5.851,68,6.04
+Portugal,rank or score updated,rank 39 score 6.241,69,6.029
+Croatia,added,,70,6.009
+Malaysia,rank or score updated,rank 50 score 5.911,71,6.005
+Peru,rank or score updated,rank 58 score 5.751,72,5.974
+Mauritius,rank or score updated,rank 87 score 5.171,73,5.939
+Hungary,rank or score updated,rank 38 score 6.281,74,5.937
+Mongolia,rank or score updated,rank 65 score 5.611,75,5.936
+Trinidad and Tobago,added,,76,5.905
+Republic of Moldova,added,,77,5.851
+Bolivia,rank or score updated,rank 59 score 5.731,78,5.835
+Russian Federation,rank or score updated,rank 49 score 5.921,79,5.834
+Venezuela,added,,80,5.756
+Libya,rank or score updated,rank 90 score 5.111,81,5.731
+North Macedonia,added,,82,5.719
+Algeria,rank or score updated,rank 83 score 5.251,83,5.714
+Bulgaria,added,,84,5.703
+Greece,rank or score updated,rank 40 score 6.221,85,5.697
+Albania,added,,86,5.662
+Indonesia,rank or score updated,rank 63 score 5.651,87,5.617
+Tajikistan,rank or score updated,rank 67 score 5.571,88,5.591
+Armenia,added,,89,5.584
+Hong Kong SAR of China,added,,90,5.569
+Georgia,added,,91,5.517
+Lao PDR,rank or score updated,rank 76 score 5.391,92,5.515
+Mozambique,repeated rows replaced,rank 94 score 4.971; rank 130 score 3.381,93,5.336
+Türkiye,rank or score updated,rank 85 score 5.211,94,5.3
+Iraq,rank or score updated,rank 91 score 5.091,95,5.212
+Gabon,rank or score updated,rank 108 score 3.971,96,5.167
+Iran,added,,97,5.151
+Côte d’Ivoire,rank or score updated,rank 80 score 5.311,98,5.148
+Nepal,rank or score updated,rank 70 score 5.511,99,5.147
+Cameroon,rank or score updated,rank 109 score 3.951,100,5.083
+South Africa,rank or score updated,rank 88 score 5.151,101,5.009
+Azerbaijan,added,,102,4.993
+Niger,repeated rows replaced,rank 101 score 4.111; rank 133 score 3.321,103,4.94
+Pakistan,rank or score updated,rank 71 score 5.491,104,4.868
+Tunisia,rank or score updated,rank 89 score 5.131,105,4.798
+Nigeria,rank or score updated,rank 79 score 5.331,106,4.788
+Senegal,rank or score updated,rank 81 score 5.291,107,4.787
+Namibia,rank or score updated,rank 117 score 3.791,108,4.781
+State of Palestine,rank or score updated,rank 92 score 5.071,109,4.694
+Kenya,rank or score updated,rank 77 score 5.371,110,4.674
+Ukraine,added,,111,4.658
+Morocco,rank or score updated,rank 68 score 5.551,112,4.646
+Guinea,repeated rows replaced,rank 103 score 4.071; rank 139 score 3.201,113,4.609
+Mali,repeated rows replaced,rank 95 score 4.951; rank 132 score 3.341,114,4.588
+Ghana,rank or score updated,rank 78 score 5.351,115,4.554
+India,rank or score updated,rank 69 score 5.531,116,4.536
+Somalia,rank or score updated,rank 120 score 3.731,117,4.508
+Uganda,rank or score updated,rank 82 score 5.271,118,4.491
+Jordan,rank or score updated,rank 84 score 5.231,119,4.478
+Mauritania,rank or score updated,rank 118 score 3.771,120,4.473
+Cambodia,rank or score updated,rank 75 score 5.411,121,4.462
+Congo,rank or score updated,rank 115 score 3.831,122,4.456
+Burkina Faso,repeated rows replaced,rank 96 score 4.931; rank 136 score 3.261,123,4.455
+Benin,rank or score updated,rank 107 score 3.991,124,4.393
+Chad,repeated rows replaced,rank 99 score 4.151; rank 134 score 3.301,125,4.385
+Lesotho,rank or score updated,rank 124 score 3.501,126,4.375
+Bangladesh,rank or score updated,rank 72 score 5.471,127,4.319
+Gambia,added,,128,4.306
+Myanmar,rank or score updated,rank 74 score 5.431,129,4.287
+Liberia,repeated rows replaced,rank 104 score 4.051; rank 137 score 3.241,130,4.28
+Togo,repeated rows replaced,rank 105 score 4.031; rank 138 score 3.221,131,4.277
+Madagascar,rank or score updated,rank 102 score 4.091,132,4.174
+Zambia,repeated rows replaced,rank 97 score 4.911; rank 131 score 3.361,133,4.106
+Sri Lanka,rank or score updated,rank 73 score 5.451,134,4.013
+Ethiopia,rank or score updated,rank 100 score 4.131,135,3.985
+Comoros,rank or score updated,rank 106 score 4.011,136,3.925
+Eswatini,rank or score updated,rank 114 score 3.851,137,3.909
+Tanzania,rank or score updated,rank 113 score 3.871,138,3.902
+Egypt,rank or score updated,rank 86 score 5.191,139,3.862
+DR Congo,repeated rows replaced,rank 126 score 3.461; rank 144 score 2.761,140,3.761
+Lebanon,repeated rows replaced,rank 93 score 3.701; rank 142 score 2.707,141,3.723
+Yemen,repeated rows replaced,rank 122 score 3.541; rank 141 score 2.891,142,3.532
+Botswana,rank or score updated,rank 110 score 3.931,143,3.464
+Zimbabwe,repeated rows replaced,rank 112 score 3.891; rank 143 score 2.811,144,3.346
+Malawi,repeated rows replaced,rank 98 score 4.891; rank 135 score 3.281,145,3.284
+Sierra Leone,rank or score updated,rank 129 score 3.401,146,3.251
+Afghanistan,rank and score unchanged,rank 147 score 1.446,147,1.446
+Angola,removed (not in official 2025 rows),rank 119 score 3.751,,
+Belarus,removed (not in official 2025 rows),rank 52 score 5.871,,
+Burundi,removed (not in official 2025 rows),rank 125 score 3.481,,
+Central African Republic,removed (not in official 2025 rows),rank 127 score 3.441,,
+Guinea-Bissau,removed (not in official 2025 rows),rank 121 score 3.711,,
+Haiti,removed (not in official 2025 rows),rank 123 score 3.521; rank 140 score 3.181,,
+Rwanda,removed (not in official 2025 rows),rank 111 score 3.911; rank 146 score 2.661,,
+South Sudan,removed (not in official 2025 rows),rank 128 score 3.421; rank 145 score 2.711,,
+Sudan,removed (not in official 2025 rows),rank 116 score 3.811,,

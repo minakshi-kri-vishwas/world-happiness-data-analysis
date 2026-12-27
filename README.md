@@ -5,7 +5,15 @@
 
 This project performs Exploratory Data Analysis (EDA) on the World Happiness Dataset using Python. It analyzes various factors affecting happiness scores across different countries and regions and presents insights through statistical analysis and visualizations.
 
-> **Note:** Data source unverified (obtained from an EDA site). Results should not be treated as real rankings.
+## 📁 Data
+
+* Source: [World Happiness Report 2026, Figure 2.1](https://worldhappiness.report/data-sharing/)
+* Period: 2023-2025 average life evaluation (0 to 10), 147 countries
+* Regions are not in the official file. Most were carried over from an earlier file, and 27 were assigned manually (see `regions.csv`).
+
+## 🧹 Cleaning Method
+
+The earlier data file had repeated countries and wrong values, so it was replaced with the official figures. It is kept unchanged as `world_happiness_2026.csv` for reference. Changes are listed in `data_changes.csv`, and checks are in `data_quality_report.md`. Blank values were not filled.
 
 ## 🚀 Features
 
@@ -39,7 +47,12 @@ This project performs Exploratory Data Analysis (EDA) on the World Happiness Dat
 ```text
 world-happiness-data-analysis/
 ├── World_Happiness_Analysis.ipynb
-├── world_happiness_2026.csv
+├── prepare_data.py
+├── world_happiness_2026_clean.csv
+├── world_happiness_2026.csv        # old, unverified
+├── regions.csv
+├── data_changes.csv
+├── data_quality_report.md
 ├── requirements.txt
 ├── README.md
 ├── LICENSE
@@ -58,6 +71,8 @@ world-happiness-data-analysis/
    pip install -r requirements.txt
 
 4. Run the notebook using Jupyter Notebook or Google Colab.
+
+To rebuild the clean data, download `WHR26_Data_Figure_2.1.xlsx` from the data page into this folder, then run `python prepare_data.py`.
 
 ## 📈 Future Improvements
 
